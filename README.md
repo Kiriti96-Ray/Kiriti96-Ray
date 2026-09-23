@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="avatar.png" width="220" style="border-radius: 50%; border: 3px solid #58a6ff;" alt="Kiriti Profile Avatar">
+  <img src="IMG_0066.jpeg" width="220" style="border-radius: 50%; border: 3px solid #58a6ff;" alt="Kiriti Profile Avatar">
   
   # Kiriti Ray Choudhury 👋
   ### Senior Data Scientist & Generative AI Systems Architect
